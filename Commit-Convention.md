@@ -1,5 +1,3 @@
-## Commit Convention
-
 커밋 메시지 유형 | 설명
 -- | --
 Feat | 새로운 기능을 추가할 경우
